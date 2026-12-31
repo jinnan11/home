@@ -15,7 +15,7 @@ export const storeState: MainState = {
   sBGCount: null as string | null, // 【状态】使用内置壁纸时用于临时指定壁纸的接口
   /* 0 不切换，1 等待 15 秒，2 等待 30 秒，3 等待 45 秒。 */
   autoBGSwitchInterval: 2 as number, // 【开关】自动切换壁纸设置
-  seasonalEffects: true, // 【开关】季节特效
+  seasonalEffects: false, // 【开关】季节特效
   mourningMode: true, // 【开关】默哀模式
   msgNameShow: false, // 【开关】信息区域显示自定义名而非原本的 URL
   siteStartShow: true, // 【开关】建站日期显示
@@ -48,7 +48,7 @@ export const storeState: MainState = {
   playerAutoplay: true, // 【开关】是否自动播放
   playerLoop: "all", // 【开关】循环播放 "all", "one", "none"
   playerOrder: "random", // 【开关】循环顺序 "list", "random"
-  webSpeech: true, // 【开关】网页语音交互总开关（包含播报歌名功能）
+  webSpeech: false, // 【开关】网页语音交互总开关（包含播报歌名功能）
   playerSpeechName: true, // 【开关】播报歌名
   playerTrLrc: true, // 【开关】翻译歌词显示开关
   playerTrLrcAlign: true, // 【开关】翻译歌词时间轴文本桥接对齐开关
