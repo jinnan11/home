@@ -151,12 +151,12 @@ const changeBg = async (type) => {
       } else if (type == 1) {
         newBgUrl = "https://uapis.cn/api/v1/image/bing-daily?random=true&format=image";
       } else if (type == 2) {
-        newBgUrl = "https://img.moehu.org/pic.php?id=gqbz";
+        newBgUrl = "https://tu.ltyuanfang.cn/api/fengjing.php";
       } else if (type == 3) {
         newBgUrl =
           deviceType === "mobile"
-            ? "https://img.moehu.org/pic.php?id=sjpic"
-            : "https://img.moehu.org/pic.php?id=pc";
+            ? "https://api.elaina.cat/random/mobile"
+            : "https://api.elaina.cat/random/pc";
       }
 
       if (type != 0) {
