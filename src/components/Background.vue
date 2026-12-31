@@ -155,7 +155,7 @@ const changeBg = async (type) => {
       } else if (type == 3) {
         newBgUrl =
           deviceType === "mobile"
-            ? "https://img.moehu.org/pics.php?id=sjpic"
+            ? "https://img.moehu.org/pic.php?id=sjpic"
             : "https://img.moehu.org/pic.php?id=pc";
       }
 
