@@ -5,7 +5,7 @@
     "icon": "/images/icon/github.png",
     "tip": "去 Github 看看",
     "tip_en": "Visit my GitHub",
-    "url": "https://github.com/imsyy"
+    "url": "https://github.com/jinnan11"
   },
   {
     "name": "BiliBili",
@@ -13,15 +13,15 @@
     "icon": "/images/icon/bilibili.png",
     "tip": "(゜-゜)つロ 干杯 ~",
     "tip_en": "(゜-゜)つロ Cheers ~",
-    "url": "https://space.bilibili.com/98544142"
+    "url": "https://space.bilibili.com/476165225"
   },
   {
     "name": "QQ",
     "name_en": "QQ",
     "icon": "/images/icon/qq.png",
-    "tip": "有什么事吗",
-    "tip_en": "What's up?",
-    "url": "https://res.abeim.cn/api/qq/?qq=1539250352"
+    "tip": "欢迎加入交流",
+    "tip_en": "Welcome to join the chat",
+    "url": "https://qm.qq.com/q/EDks4JKEgw"
   },
   {
     "name": "Email",
@@ -29,22 +29,6 @@
     "icon": "/images/icon/email.png",
     "tip": "来封 Email ~",
     "tip_en": "Send an email ~",
-    "url": "mailto:one@imsyy.top"
-  },
-  {
-    "name": "Twitter",
-    "name_en": "Twitter",
-    "icon": "/images/icon/twitter.png",
-    "tip": "你懂的 ~",
-    "tip_en": "You know ~",
-    "url": "https://x.com/iimmsyy"
-  },
-  {
-    "name": "Telegram",
-    "name_en": "Telegram",
-    "icon": "/images/icon/telegram.png",
-    "tip": "你懂的 ~",
-    "tip_en": "You know ~",
-    "url": "https://t.me/bottom_user"
+    "url": "mailto:one@jinnan.top"
   }
 ]
